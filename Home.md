@@ -1,46 +1,22 @@
-Project Title: JADE – A Simple Voice Chat AI Assistant
+`****Project Title: JADE – A Simple Voice Chat AI Assistant****`
 
-Objective:
-To create a basic voice chat AI that can handle simple commands, offer conversational interaction, and assist with small tasks like setting reminders or fetching information.
+Alright, here’s what we’ll need for the voice assistant project:
 
-Key Features:
+Speech Recognition (Speech-to-Text)
+We’ll use SpeechRecognition for converting the user’s speech into text—it’s reliable for most cases. If we need more accuracy, we could look into Whisper, which is OpenAI’s advanced model.
 
-Voice Command Recognition:
-Focus on enabling the assistant to understand a few commands and perform actions like setting reminders or answering simple questions.
+Text Processing (NLP + AI Response)
+For text processing, instead of just using GPT-4, we can actually dive into Natural Language Processing (NLP). We’ll start by using NLP to break down the user’s input—like tokenizing the text, identifying parts of speech, and even detecting named entities. This will help us understand the meaning and intent behind what the user is saying.
+Then, we’ll send that processed input to openai to get GPT-4 to generate a response. This way, we’ll have smarter interactions and can even add custom NLP models for tasks like intent recognition or entity extraction in the future.
 
-Text-to-Speech (TTS):
-Implement basic voice responses to engage the user.
+Text-to-Speech (TTS)
+For speaking the responses, we can go with pyttsx3, which works offline and is simple to set up. If we want something cloud-based, gTTS could also work for generating the speech, but it requires an internet connection.
 
-Basic Task Integration:
-Start with integrating one or two useful features, like telling the time, weather, or performing simple actions like opening apps.
+IoT Integration (Future Expansion)
+If we plan to control smart devices like lights or thermostats, we can use gpiozero if we're on a Raspberry Pi. Otherwise, we could go with paho-mqtt to communicate with IoT devices over MQTT.
 
-Simple User Interface:
-Design a simple interface that allows for easy interaction (e.g., voice button to start the conversation).
+Emotion Detection (Future Enhancement)
+We could also think about integrating text2emotion to detect the user’s emotions from their input. This would let the assistant adjust its responses based on the tone or mood.
 
-Technologies Used:
-
-Google Speech-to-Text API (or a similar free service)
-Google Text-to-Speech (or an open-source alternative)
-Python with libraries like speech_recognition and pyttsx3
-Timeline:
-
-Phase 1 (Initial Setup - 1 month):
-
-Research basic voice assistant technologies
-Set up speech-to-text and text-to-speech functionality
-Phase 2 (Basic Features Implementation - 1 month):
-
-Implement voice command recognition for simple tasks
-Test and refine the AI’s responses
-Phase 3 (Testing & Improvement - 1 month):
-
-Test with users (friends, classmates)
-Collect feedback and improve accuracy
-Challenges to Consider:
-
-Accuracy of Speech Recognition:
-This might be a bit tricky with background noise or accents, so focus on making it work well in simple scenarios.
-
-Limited Features Initially:
-Start small with just a few features and expand as you progress. Keep the scope realistic based on your time and skill level.
-
+Memory for Natural Conversations (Future Plan)
+In the future, we’ll work on giving the assistant memory to make conversations feel more natural. This means the assistant will remember things like user preferences, past conversations, and specific context, making the interactions smoother and more engaging over time.
