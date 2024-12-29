@@ -23,7 +23,7 @@ Alright, here’s what we’ll need for the voice assistant project:
 
 ---
 
-Here's the to-do list with the bolded parts removed:
+Here's the to-do list:
 
 ---
 
