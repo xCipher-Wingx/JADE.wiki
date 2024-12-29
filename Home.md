@@ -23,4 +23,26 @@ Alright, here’s what we’ll need for the voice assistant project:
 
 ---
 
-How’s this now? With the memory plan, the assistant will be able to build on previous chats, which should make it feel more personal and responsive.
+Here's the to-do list with the bolded parts removed:
+
+---
+
+### **Voice Assistant To-Do List**
+
+- [+] User Input (Speech)  
+   - Set up microphone to capture user speech.
+   
+- [+] Speech Recognition (Speech-to-Text)  
+   - Implement SpeechRecognition or Whisper to convert speech into text.
+
+- [ ] Text Processing (NLP)  
+   - Implement NLP techniques (tokenization, part-of-speech tagging, named entity recognition) to process and understand the text.
+
+- [ ] AI Response Generation (Text Processing + GPT-4)  
+   - Send processed text to openai for generating a response using GPT-4.
+
+- [ ] Text-to-Speech (TTS)  
+   - Implement pyttsx3 or gTTS to convert the response text into speech.
+   - Set up the assistant to speak the generated response.
+
+---
